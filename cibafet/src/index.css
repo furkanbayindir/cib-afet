@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --radius: 12px;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  @apply font-inter;
+  color: #333333;
+  background-color: #FFFFFF;
+  background-image:
+    linear-gradient(135deg, #F5F5F5 25%, rgba(245,245,245,0) 25%),
+    linear-gradient(315deg, #F5F5F5 25%, rgba(245,245,245,0) 25%);
+  background-size: 20px 20px;
+  background-position: 0 0, 10px 10px;
+}
